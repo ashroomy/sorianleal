@@ -15,8 +15,7 @@ export default function Home() {
       </div>
       <div className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start mt-10">
         <p className="text-lg text-center sm:text-left">
-          We're working hard to bring you an amazing experience. Stay tuned for
-          updates!
+          We are working hard to bring you an amazing experience. Stay tuned for updates!
         </p>
       </div>
     </div>
